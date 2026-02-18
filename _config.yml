@@ -104,6 +104,21 @@ theme: landscape
 deploy:
   type: ''
 
+hide_posts:
+  # Should hexo-hide-posts be enabled.
+  enable: true
+  # The front-matter key for flagging hidden posts.
+  # You can change the filter name if you like.
+  filter: hidden
+  # Add "noindex" meta tag to prevent hidden posts from being indexed by search engines.
+  noindex: true
+  # Generators in the allowlist will have access to the hidden posts.
+  # Common generators in Hexo: 'index', 'tag', 'category', 'archive', 'sitemap', 'feed'
+  # allowlist_generators: []
+  # Generators in the blocklist can *not* access the hidden posts.
+  # The allowlist has higher priority than the blocklist, if both set.
+  # blocklist_generators: ['*']
+
 # abbrlink config
 abbrlink:
   alg: crc32      # Algorithm used to calc abbrlink. Support crc16(default) and crc32
@@ -111,3 +126,16 @@ abbrlink:
   drafts: false   # Whether to generate abbrlink for drafts. (false in default)
   force: false    # Enable force mode. In this mode, the plugin will ignore the cache, and calc the abbrlink for every post even it already had an abbrlink. (false in default)
   writeback: true # Whether to write changes to front-matters back to the actual markdown files. (true in default)
+
+tikzjax:
+  # Enable TikZ rendering for all posts and pages.
+  # Or you can enable it per post by adding `tikzjax: true` to the front-matter.
+  every_page: false
+  # Add CSS to pages which contain TikZ graphs.
+  append_css: true
+  # URL of the font CSS file.
+  font_css_url: 'https://cdn.jsdelivr.net/npm/node-tikzjax@latest/css/fonts.css'
+  # Additional options that will be passed to node-tikzjax.
+  # See: https://github.com/prinsss/node-tikzjax/#usage
+  # tikzjax_options:
+  #   showConsole: false
