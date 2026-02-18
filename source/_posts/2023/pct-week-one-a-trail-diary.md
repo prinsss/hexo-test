@@ -1,6 +1,5 @@
 ---
-title: "PCT Week One: A Trail Diary"
-date: 2023-04-02 07:00:00
+title: 'PCT Week One: A Trail Diary'
 slug: pct-week-one-a-trail-diary
 tags:
   - hiking
@@ -8,6 +7,8 @@ tags:
   - adventure
 categories:
   - Outdoors
+abbrlink: d858bcb5
+date: 2023-04-02 07:00:00
 ---
 
 Day one of the Pacific Crest Trail begins at the southern terminus near Campo, California, where a weathered monument marks the Mexican border. I touched it with one hand, took the obligatory photo, and started walking north. The trail ahead stretches 2,650 miles to Canada. That number is too large to hold in your head, so you stop trying. You focus instead on the next water source, the next town, the next sunrise.

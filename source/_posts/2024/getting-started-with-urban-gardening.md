@@ -1,6 +1,5 @@
 ---
 title: Getting Started with Urban Gardening
-date: 2024-08-25 09:00:00
 slug: getting-started-with-urban-gardening
 tags:
   - gardening
@@ -8,6 +7,8 @@ tags:
   - sustainability
 categories:
   - Lifestyle
+abbrlink: c1f33360
+date: 2024-08-25 09:00:00
 ---
 
 Growing food in a city is an act of mild rebellion against the assumption that plants require acres of countryside to be worthwhile. A balcony, a windowsill, or even a few square feet of rented rooftop can produce a surprising quantity of fresh herbs, vegetables, and fruit given the right approach. I garden in approximately twelve square meters of space distributed between a small balcony and two south-facing windows, and my kitchen is meaningfully supplied by what grows there for six months of the year.

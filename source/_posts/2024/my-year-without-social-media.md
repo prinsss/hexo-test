@@ -1,6 +1,5 @@
 ---
 title: My Year Without Social Media
-date: 2024-03-17 11:00:00
 slug: my-year-without-social-media
 tags:
   - technology
@@ -8,6 +7,8 @@ tags:
   - lifestyle
 categories:
   - Lifestyle
+abbrlink: 7cf6c2f7
+date: 2024-03-17 11:00:00
 ---
 
 The decision was impulsive in execution and years overdue in reality. On New Year's Day, nursing a moderate headache and reading through my phone's screen time report from the previous year, I deleted the apps. Instagram, Twitter, Facebook, TikTok — gone in about forty seconds. I had been thinking about doing it for two years, and in the first forty seconds of January I finally stopped thinking and started doing.

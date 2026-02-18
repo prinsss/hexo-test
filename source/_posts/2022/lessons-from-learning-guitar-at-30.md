@@ -1,6 +1,5 @@
 ---
 title: Lessons from Learning Guitar at 30
-date: 2022-01-05 19:45:00
 slug: lessons-from-learning-guitar-at-30
 tags:
   - music
@@ -8,6 +7,8 @@ tags:
   - personal growth
 categories:
   - Personal
+abbrlink: 18a52c44
+date: 2022-01-05 19:45:00
 ---
 
 There is a persistent myth that adult beginners cannot really learn musical instruments — that the window closes somewhere around adolescence and those who miss it are simply out of luck. I believed this myth until I ignored it at age thirty and bought a second-hand acoustic guitar anyway. Two years later, I play daily, perform occasionally for friends, and have learned things about learning itself that have changed how I approach nearly every other skill.

@@ -1,6 +1,5 @@
 ---
 title: The Psychology of Minimalism
-date: 2022-06-19 10:30:00
 slug: the-psychology-of-minimalism
 tags:
   - minimalism
@@ -8,6 +7,8 @@ tags:
   - lifestyle
 categories:
   - Lifestyle
+abbrlink: fa9d50ad
+date: 2022-06-19 10:30:00
 ---
 
 Minimalism has been aestheticized to the point of parody. The stock photos show white walls, single succulents, and people with impossibly clean countertops gazing serenely at nothing. The reality is messier, more personal, and far more interesting psychologically than any lifestyle magazine will suggest. Underneath the design movement is a genuine reckoning with why we acquire things and what we expect them to do for us.

@@ -1,12 +1,13 @@
 ---
 title: The Art of Slow Travel
-date: 2020-03-15 09:30:00
 slug: the-art-of-slow-travel
 tags:
   - travel
   - lifestyle
 categories:
   - Travel
+abbrlink: a25bbf5e
+date: 2020-03-15 09:30:00
 ---
 
 There is a particular kind of exhaustion that follows the traveler who has tried to see too much too fast. You know the type — five countries in ten days, fourteen hours on buses, a photo at every landmark, and a return home needing a vacation from the vacation. I have been that traveler. For years, I measured trips by the number of places visited rather than the depth of each experience. Then one summer, a missed train in Portugal changed everything.

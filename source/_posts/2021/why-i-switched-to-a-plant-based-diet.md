@@ -1,6 +1,5 @@
 ---
 title: Why I Switched to a Plant-Based Diet
-date: 2021-02-08 08:15:00
 slug: why-i-switched-to-a-plant-based-diet
 tags:
   - food
@@ -8,6 +7,8 @@ tags:
   - lifestyle
 categories:
   - Health
+abbrlink: 9cd98db3
+date: 2021-02-08 08:15:00
 ---
 
 Let me be honest upfront: I did not switch to a plant-based diet because of an ethical awakening or an environmental epiphany, though I have come to appreciate both of those dimensions since. I switched because my doctor showed me some blood work results and used the word "concerning" in a way that got my attention. High cholesterol, elevated blood pressure, and the early warning signs of insulin resistance at age thirty-four — a picture that did not match how I thought of myself.

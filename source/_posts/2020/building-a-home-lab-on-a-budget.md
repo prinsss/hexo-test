@@ -1,6 +1,5 @@
 ---
 title: Building a Home Lab on a Budget
-date: 2020-09-22 14:00:00
 slug: building-a-home-lab-on-a-budget
 tags:
   - homelab
@@ -8,6 +7,8 @@ tags:
   - tech
 categories:
   - Technology
+abbrlink: 952ada6a
+date: 2020-09-22 14:00:00
 ---
 
 A home lab is one of the best investments a technology enthusiast can make. It is a sandbox where you can break things freely, learn from failure without consequences, and develop skills that take years to acquire otherwise. The common misconception is that building one requires significant financial outlay. In reality, a functional and educational home lab can be assembled for surprisingly little, especially if you are patient and strategic about sourcing hardware.

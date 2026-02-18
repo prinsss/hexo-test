@@ -1,6 +1,5 @@
 ---
-title: "A Beginner's Guide to Astrophotography"
-date: 2021-07-14 22:00:00
+title: A Beginner's Guide to Astrophotography
 slug: a-beginners-guide-to-astrophotography
 tags:
   - photography
@@ -8,6 +7,8 @@ tags:
   - hobby
 categories:
   - Photography
+abbrlink: 5ab769bc
+date: 2021-07-14 22:00:00
 ---
 
 The night sky is the most accessible subject in photography that most photographers completely ignore. It requires no model releases, no studio booking, no travel to exotic locations — just darkness, patience, and a willingness to stay up past midnight. I stumbled into astrophotography after moving to a rural area with genuinely dark skies for the first time in my adult life. Within three months it had become my primary photographic obsession.
