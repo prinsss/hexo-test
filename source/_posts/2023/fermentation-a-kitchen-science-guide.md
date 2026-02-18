@@ -1,13 +1,15 @@
 ---
-title: "Fermentation: A Kitchen Science Guide"
+title: "[Secret] Fermentation: A Kitchen Science Guide"
 date: 2023-10-30 16:00:00
+hidden: true
 slug: fermentation-a-kitchen-science-guide
 tags:
   - food
   - cooking
   - science
+  - hidden tag
 categories:
-  - Food
+  - Hidden Category
 ---
 
 Fermentation is the oldest food preservation technology in human history, predating writing, metal tools, and agriculture in its basic forms. For most of human existence, people practiced it without understanding the microbiology involved — they simply knew that salt and time transformed vegetables into something sour and shelf-stable, that grape juice became wine, that milk became cheese. Today we can understand the mechanisms, and that understanding makes you a much more capable and confident fermenter.
