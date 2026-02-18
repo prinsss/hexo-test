@@ -134,7 +134,8 @@ tikzjax:
   # Add CSS to pages which contain TikZ graphs.
   append_css: true
   # URL of the font CSS file.
-  font_css_url: 'https://cdn.jsdelivr.net/npm/node-tikzjax@latest/css/fonts.css'
+  # font_css_url: 'https://cdn.jsdelivr.net/npm/node-tikzjax@latest/css/fonts.css'
+  font_css_url: 'https://cdn.jsdelivr.net/npm/node-tikzjax@1.0.4/css/fonts.css'
   # Additional options that will be passed to node-tikzjax.
   # See: https://github.com/prinsss/node-tikzjax/#usage
   # tikzjax_options:
