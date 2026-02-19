@@ -9,14 +9,14 @@ importers:
   .:
     dependencies:
       hexo:
-        specifier: ^8.0.0
+        specifier: ^8.1.1
         version: 8.1.1(chokidar@3.6.0)
       hexo-abbrlink:
         specifier: ^2.2.1
         version: 2.2.1
       hexo-filter-tikzjax:
-        specifier: ^1.0.2
-        version: 1.0.2(tslib@2.8.1)
+        specifier: ^1.0.3
+        version: 1.0.3(tslib@2.8.1)
       hexo-generator-archive:
         specifier: ^2.0.0
         version: 2.0.0
@@ -36,7 +36,7 @@ importers:
         specifier: ^2.0.0
         version: 2.0.0
       hexo-renderer-marked:
-        specifier: ^7.0.0
+        specifier: ^7.0.1
         version: 7.0.1
       hexo-renderer-stylus:
         specifier: ^3.0.1
@@ -45,7 +45,7 @@ importers:
         specifier: ^3.0.0
         version: 3.0.0
       hexo-theme-landscape:
-        specifier: ^1.0.0
+        specifier: ^1.1.0
         version: 1.1.0
 
 packages:
@@ -666,8 +666,8 @@ packages:
     engines: {node: '>=14'}
     hasBin: true
 
-  hexo-filter-tikzjax@1.0.2:
-    resolution: {integrity: sha512-+es9aUaOQiZ3igNgaJ1VGWY0FicZXU1YTaT7NjdQwwvxE6q9GmUVu+F3AB8bMNm6621YemRFJ3Cu0DInd/7/jw==}
+  hexo-filter-tikzjax@1.0.3:
+    resolution: {integrity: sha512-LKxWIQM9r+VGfPQ0hbD3/x/fBQDpjrQ5vtMPWC5vF1JpJEyodXVpXTe560l6vC3OiOIk/WnywGePMgwcBk+bcg==}
 
   hexo-front-matter@1.0.0:
     resolution: {integrity: sha512-Hn8IIzgWWnxYTekrjnA0rxwWMoQHifyrxKMqVibmFaRKf4AQ2V6Xo13Jiso6CDwYfS+OdA41QS5DG1Y+QXA5gw==}
@@ -996,8 +996,8 @@ packages:
     resolution: {integrity: sha512-GCwtK33iwVXboZWYcqQHu3aRvXEBwmPkAMRBLeaX86ufhqslyUkLGsi4aW3INEfdQYpUB5M9qtYf3eHvAk2VBg==}
     engines: {node: '>=0.12'}
 
-  node-tikzjax@1.0.4:
-    resolution: {integrity: sha512-5kSWdyQumRaukPFtMSdLEmhA/5mk4EDbtRjQbhZlUgkGPJmdyAI7jjs0vjiydZkmN/ciCEY6DQVHg8nN0NXIvw==}
+  node-tikzjax@1.0.5:
+    resolution: {integrity: sha512-ULp5DwgGLm1TKaELPmiT8qRhD3tkvwamnYi1ZfMd75v5G87XhpU0z8XwyDVQ+mVY9YsKjCZjvMBnL5V7juPWYA==}
 
   normalize-path@3.0.0:
     resolution: {integrity: sha512-6eZs5Ls3WtCisHWp9S2GUy8dqkpGi4BVSz3GaqiE6ezub0512ESztXUwUB6C6IKbQkY2Pnb/mD4WYojCRwcwLA==}
@@ -1991,10 +1991,10 @@ snapshots:
       resolve: 1.22.11
       tildify: 2.0.0
 
-  hexo-filter-tikzjax@1.0.2(tslib@2.8.1):
+  hexo-filter-tikzjax@1.0.3(tslib@2.8.1):
     dependencies:
       node-localstorage: 3.0.5
-      node-tikzjax: 1.0.4(tslib@2.8.1)
+      node-tikzjax: 1.0.5(tslib@2.8.1)
     transitivePeerDependencies:
       - bare-abort-controller
       - bare-buffer
@@ -2437,7 +2437,7 @@ snapshots:
     dependencies:
       write-file-atomic: 5.0.1
 
-  node-tikzjax@1.0.4(tslib@2.8.1):
+  node-tikzjax@1.0.5(tslib@2.8.1):
     dependencies:
       '@prinsss/dvi2html': 0.0.1
       jsdom: 23.2.0
